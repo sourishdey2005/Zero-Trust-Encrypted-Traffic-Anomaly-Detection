@@ -245,5 +245,3 @@ Executing the pipeline automatically exports two downloadable archives in `/kagg
 
 ---
 
-
-```
