@@ -12,7 +12,9 @@
 [![Runtime](https://img.shields.io/badge/Hardware-100%25_CPU_Engineered-0D9488?style=for-the-badge)]()
 [![License](https://img.shields.io/badge/License-MIT-1E293B?style=for-the-badge)](LICENSE)
 
-*Payload-Agnostic • IP-Blind Dynamic Multigraphs • Dynamic Edge-Conditioned GATv2 • Strictly Causal $\Delta\tau$-Linformer ($\mathcal{O}(T \cdot k)$) • Split Conformal Zero-Day Calibration*
+<div align="center">
+
+*Payload-Agnostic • IP-Blind Dynamic Multigraphs • Dynamic Edge-Conditioned GATv2 • Strictly Causal Δτ-Linformer (O(T · k)) • Split Conformal Zero-Day Calibration*
 
 </div>
 
