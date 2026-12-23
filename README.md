@@ -35,6 +35,9 @@
 
 ## 1. Overview & Core Contributions
 
+<img width="1774" height="887" alt="b37933d2-7c6e-4faa-91dd-a9291d0e5bc5" src="https://github.com/user-attachments/assets/62080ee8-6325-40f2-9ff4-970f79312d9f" />
+
+
 Modern enterprise networks operate under encrypted transport protocols—including **TLS 1.3**, **QUIC**, **IPSec/WireGuard VPNs**, and **Tor**—rendering traditional payload-based Deep Packet Inspection (DPI) ineffective. Adversaries exploit this visibility gap to conceal Command-and-Control (C2) beaconing, multi-host lateral movement, and low-and-slow data exfiltration inside encrypted channels.
 
 **ST-FlowFormer** is an end-to-end, CPU-engineered spatio-temporal graph transformer built for zero-trust network telemetry. It resolves three fundamental limitations in existing Network Intrusion Detection Systems (NIDS):
