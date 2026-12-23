@@ -36,6 +36,9 @@
 ## 1. Overview & Core Contributions
 
 <img width="1774" height="887" alt="b37933d2-7c6e-4faa-91dd-a9291d0e5bc5" src="https://github.com/user-attachments/assets/62080ee8-6325-40f2-9ff4-970f79312d9f" />
+<img width="3840" height="1488" alt="st_flowformer_7model_comparison" src="https://github.com/user-attachments/assets/32563696-32db-4e53-9ffc-511c5943e10c" />
+<img width="3600" height="2640" alt="st_flowformer_diagnostics" src="https://github.com/user-attachments/assets/c776ab08-c0bb-4328-b691-e3c894d4718f" />
+
 
 
 Modern enterprise networks operate under encrypted transport protocols—including **TLS 1.3**, **QUIC**, **IPSec/WireGuard VPNs**, and **Tor**—rendering traditional payload-based Deep Packet Inspection (DPI) ineffective. Adversaries exploit this visibility gap to conceal Command-and-Control (C2) beaconing, multi-host lateral movement, and low-and-slow data exfiltration inside encrypted channels.
